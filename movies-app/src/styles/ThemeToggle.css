@@ -1,0 +1,59 @@
+/* Theme Toggle Button Styles */
+
+.theme-toggle {
+  background: none;
+  border: 2px solid #e50914;
+  color: #e50914;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  font-size: 18px;
+}
+
+.theme-toggle:hover {
+  background: #e50914;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.theme-toggle:active {
+  transform: scale(0.95);
+}
+
+.theme-icon {
+  transition: transform 0.3s ease;
+}
+
+.theme-toggle:hover .theme-icon {
+  transform: rotate(20deg);
+}
+
+/* Dark theme specific */
+[data-theme="dark"] .theme-toggle {
+  border-color: #e50914;
+  color: #e50914;
+}
+
+/* Light theme specific */
+[data-theme="light"] .theme-toggle {
+  border-color: #333;
+  color: #333;
+}
+
+[data-theme="light"] .theme-toggle:hover {
+  background: #333;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .theme-toggle {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+}
